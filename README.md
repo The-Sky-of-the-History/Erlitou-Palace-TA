@@ -36,10 +36,12 @@
   * *核心亮点：验证一号资产复用率；通过视觉遮蔽解决深坑遗迹穿帮；建立宏观空间构图意识。*
 - 📜 [DevLog 04 | 残存边界推演与茅草材质管线定型](Docs/DevLog/DevLog_04.md)
   * *核心亮点：建立图纸-Blender-UE三段式自动化管线；解决复杂比例尺推演与联动高度重构。*
-- 📜 [DevLog 05 | 8号、5号基址：跨墙敞廊与府库排房](Docs/DevLog_05.md)
+- 📜 [DevLog 05 | 8号、5号基址：跨墙敞廊与府库排房](Docs/DevLog/DevLog_05.md)
   * *核心亮点：处理非等比适配坐标系数；纯Python脚本后台部署 15 樘双向交互门系统。*
-- 📜 [DevLog 06 | M04 墓 M1：从白盒到材质 v1 冻结](Docs/DevLog_06.md)
+- 📜 [DevLog 06 | M04 墓 M1：从白盒到材质 v1 冻结](Docs/DevLog/DevLog_06.md)
   * *核心亮点：为图纸逐线标注证据颜色，隔开实证与假设；四角贯穿黑缝改几何封堵，射线验证。*
+- 📜 [DevLog 07 | M05 / M06 材质：从占位墙盒到量得出来的六种材料](Docs/DevLog/DevLog_07.md)
+  * *核心亮点：建视觉标尺量化排查，分离测试精准溯源；固化多机位回滚SOP，弃用失效Tint重构质感。*
 
 ### 📊 性能基准测试 (Benchmarks)
 - 📊 [v0.1 夏朝白盒+初级材质场景性能基线 (2324个Actor实测)](Docs/Performance_data/Performance_Baseline_v0.1.md)
