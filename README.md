@@ -48,8 +48,8 @@
 ### 📊 性能基准测试 (Benchmarks)
 - 📊 [v0.1 夏朝白盒+初级材质场景性能基线 (2324个Actor实测)](Docs/Performance%20data/Performance_Baseline_v0.1.md)
   * *基于 RTX 5060 实测。覆盖宫城俯瞰、地宫窄道、交互瞬态三大负载场景，确立后续优化的量化基准。*
-- 📊 [M04 墓 M1 性能复测报告 v0.1](docs/M04_性能报告_v0.1.md)
-  * *四组采样 + A/B 增量；编辑器视口 69%/100% 双档，含三条口径偏差说明。*
+- 📊 [M04 墓 M1 材质 v0.1 性能测试报告](Docs/Performance%20data/M04_材质v0.1_性能测试报告.md)
+  * *三机位 59.7–62.5 fps；关闭 M04 后升至 96.5 fps，量化其约占坑内视角四成 GPU 预算。*
     
 ### 📁 核心技术档案 (Technical Specs)
 - 📘 [11号/7号基址完整技术说明书 (1.9万字详尽版)](Docs/Design/Spec_11_7_Bases.md)
