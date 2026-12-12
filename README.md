@@ -46,7 +46,7 @@
   * *核心亮点：确立证据分级与参数化坐标；将黑布/UV问题溯源至底层几何，建立材质与性能实测闭环。*
 
 ### 📊 性能基准测试 (Benchmarks)
-- 📊 [v0.1 夏朝白盒+初级材质场景性能基线 (2324个Actor实测)](Docs/Performance_data/Performance_Baseline_v0.1.md)
+- 📊 [v0.1 夏朝白盒+初级材质场景性能基线 (2324个Actor实测)](Docs/Performance%20data/Performance_Baseline_v0.1.md)
   * *基于 RTX 5060 实测。覆盖宫城俯瞰、地宫窄道、交互瞬态三大负载场景，确立后续优化的量化基准。*
 - 📊 [M04 墓 M1 性能复测报告 v0.1](docs/M04_性能报告_v0.1.md)
   * *四组采样 + A/B 增量；编辑器视口 69%/100% 双档，含三条口径偏差说明。*
