@@ -60,6 +60,8 @@
   * *M00–M19 坐标表、迷宫 40 段、门/火盆/天光/PPV 表。*
 - 📘 [DevLog07 合订本 一｜基线与方案](Docs/Design/07_DevLog07_Vol1.md)
   * *台账先行，11 个材质族映射 + 五类分账，把施工口径与硬约束一次钉死。*
+- 📘 [DevLog08 合订本 一｜基线与方案](Docs/Design/11_DevLog08_Vol1.md)
+  * *24 篇合成底本，门位表与暗渠 U-01~U-09 的方案、令与口径一次定清。*
 - 📘 [DevLog07 合订本 二｜量尺与定位](Docs/Design/08_DevLog07_Vol2.md)
   * *造尺量化六材偏移，溯源到贴图与法线；标定判读上限，改问法不改几何。*
 - 📘 [DevLog07 合订本 三｜执行与验证](Docs/Design/09_DevLog07_Vol3.md)
