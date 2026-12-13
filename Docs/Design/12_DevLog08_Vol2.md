@@ -522,11 +522,11 @@ firetest_pie_stat2.png 那张无 HUD 帧里，整面东墙从地面一直亮到�
 
 ### 二、两张
 
-[图 1](../../picture/devlog08-vol2-01.png)
+![图 1](../../picture/devlog08-vol2-01.png)
 
 图 1　A 张，5000 K。左夯土米黄、中木板褐、右石面灰褐，三块彼此清楚，底色接近中性。均值 68.81。
 
-[图 2](../../picture/devlog08-vol2-02.png)
+![图 2](../../picture/devlog08-vol2-02.png)
 
 图 2　B 张，2000 K。三块全部落进橙黄一色里，但仍能一眼分开：左最亮、中最暗、右居中。均值 63.60。
 
