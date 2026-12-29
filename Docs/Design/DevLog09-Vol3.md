@@ -4051,7 +4051,7 @@ _diag_auto_cam1.png、_diag_auto_cam3.png：自动曝光对照（正常白天观
 
 _diag_manual_cam1.png：MANUAL 档对照（0.12，近全黑）。
 
-[图 1](../../picture/devlog09-vol3-01.png)
+[图 1](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-01.png)
 
 ## 28｜试 2 修正：遮挡物 ＋ 两步曝光（2026-12-01）
 
@@ -5665,9 +5665,9 @@ MEE 半轴与最深内凹点：
 | S3 | 13.72 × 51.69 | 12.5 × 50 | −75,840, 31,916 | 4.17 m |
 | S4 | 22.76 × 35.93 | 22.5 × 35 | −80,715, 26,864 | 4.74 m |
 
-[图 2](../../picture/devlog09-vol3-02.png)
+[图 2](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-02.png)
 
-[图 3](../../picture/devlog09-vol3-03.png)
+[图 3](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-03.png)
 
 S4 为什么没到 12% （如实说明，不作为过关理由）：
 
@@ -5737,23 +5737,23 @@ UE Python 5.8 的 MeshDescription 不暴露任何颜色读取接口（dir() 里 
 
 Y 与 yaw 不属指定口径。原 −72,690 / Y 40,000 / yaw 180 在 200 m 高度下把南侧两块压到画外，改为 Y 27,060、yaw 90，让 X 长轴落在画面横向（±207 m 足迹）、Y 向可见域 @@@origin:%5C%5B21%2C935%2C%2046%2C515%5C%5D#display:0#math:21%2C935%2C%2046%2C515@@@ 完整包住 23036…45524，四洲全入画。高度、pitch、X 未变。
 
-[图 4](../../picture/devlog09-vol3-04.png)
+[图 4](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-04.png)
 
-[图 5](../../picture/devlog09-vol3-05.png)
+[图 5](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-05.png)
 
 30 m 帧近岸水线 2× 裁切，用于看 2–5 cm 的细碎：
 
-[图 6](../../picture/devlog09-vol3-06.png)
+[图 6](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-06.png)
 
 生成器侧俯视检验图（10 uu/px，青色＝水面，米色＝沙洲，黑线为 −960 等高线），用于逐块看轮廓：
 
-[图 7](../../picture/devlog09-vol3-07.png)
+[图 7](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-07.png)
 
-[图 8](../../picture/devlog09-vol3-08.png)
+[图 8](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-08.png)
 
-[图 9](../../picture/devlog09-vol3-09.png)
+[图 9](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-09.png)
 
-[图 10](../../picture/devlog09-vol3-10.png)
+[图 10](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-10.png)
 
 8 台账两句（已写入）
 
@@ -5914,11 +5914,11 @@ LevelEditorSubsystem: BuildLightMaps. Start building lighting for /Game/_MyProje
 
 交叉验证：中点相机 Z = −868.06，与二期定版表里"中 200 m → −868.06" 逐位一致 ，说明"地面读回"取的是排除水面后的地形（河床），不是水面，口径没漂。
 
-[图 11](../../picture/devlog09-vol3-11.png)
+[图 11](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-11.png)
 
-[图 12](../../picture/devlog09-vol3-12.png)
+[图 12](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-12.png)
 
-[图 13](../../picture/devlog09-vol3-13.png)
+[图 13](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-13.png)
 
 4 判读（只答三问）
 
@@ -6160,7 +6160,7 @@ B. 补充取证：同一机位严格 A/B（隐藏 / 显示 VEG_）
 
 结果帧一：30 m 同机位
 
-[图 14](../../picture/devlog09-vol3-14.png)
+[图 14](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-14.png)
 
 画面中草叶呈现尖亮基暗的明暗分层，单片轮廓与簇间空隙可分辨。远处草带仍偏浅，成因是固定叶色 (0.28, 0.34, 0.16) 叠加偏蓝环境光，与贴图方差无关。
 
@@ -6180,7 +6180,7 @@ B. 补充取证：同一机位严格 A/B（隐藏 / 显示 VEG_）
 
 结果帧二：3 m 近景
 
-[图 15](../../picture/devlog09-vol3-15.png)
+[图 15](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-15.png)
 
 近景可见三项细节：一是叶缘锯齿，边缘呈不规则齿状而非直线；二是中脉，叶片中央有一条纵向压暗带；三是斜向侧脉，由中脉向叶缘倾斜的浅色纹路。三项共同构成"边缘可辨"的实物依据，同时也说明 alpha 已正确接入 Opacity Mask。
 
@@ -6281,33 +6281,33 @@ UV 口径：U 0 → 2.5（绕干 2.5 圈），V 0 → 2.9254（4 m 一个循环�
 
 Blender 干净背景（α 透明）
 
-[图 16](../../picture/devlog09-vol3-16.png)
+[图 16](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-16.png)
 
-[图 17](../../picture/devlog09-vol3-17.png)
+[图 17](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-17.png)
 
-[图 18](../../picture/devlog09-vol3-18.png)
+[图 18](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-18.png)
 
 30 m 同机位
 
-[图 19](../../picture/devlog09-vol3-19.png)
+[图 19](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-19.png)
 
 树皮特写
 
-[图 20](../../picture/devlog09-vol3-20.png)
+[图 20](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-20.png)
 
 UE 实景样张（临时 Actor + 聚光，拍完即删，未存盘）
 
-[图 21](../../picture/devlog09-vol3-21.png)
+[图 21](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-21.png)
 
-[图 22](../../picture/devlog09-vol3-22.png)
+[图 22](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-22.png)
 
-[图 23](../../picture/devlog09-vol3-23.png)
+[图 23](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-23.png)
 
-[图 24](../../picture/devlog09-vol3-24.png)
+[图 24](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-24.png)
 
-[图 25](../../picture/devlog09-vol3-25.png)
+[图 25](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-25.png)
 
-[图 26](../../picture/devlog09-vol3-26.png)
+[图 26](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-26.png)
 
 留档
 
@@ -6372,15 +6372,15 @@ Leaf：BLEND_MASKED / MSM_TWO_SIDED_FOLIAGE / 双面  开  / Clip 0.3333；Desat
 
 30 m（水平 3,000 cm / 三维 3,022.13 cm）
 
-[图 27](../../picture/devlog09-vol3-27.png)
+[图 27](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-27.png)
 
 树干局部（6× 最近邻放大，能看到亮边与暗芯的分布）：
 
-[图 28](../../picture/devlog09-vol3-28.png)
+[图 28](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-28.png)
 
 100 m（水平 10,000 cm / 三维 10,008.19 cm）
 
-[图 29](../../picture/devlog09-vol3-29.png)
+[图 29](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-29.png)
 
 机位（与第 1 轮逐位相同）
 
@@ -6460,7 +6460,7 @@ Leaf：BLEND_MASKED / MSM_TWO_SIDED_FOLIAGE / 双面  开  / Clip 0.3333；Desat
 
 #### 4.5 100 m 冠缘
 
-[图 30](../../picture/devlog09-vol3-30.png)
+[图 30](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-30.png)
 
 外缘仍是逐张叶卡拼出来的锯齿与空隙，没有出现低模球冠那样平滑的轮廓。 判据 3 仍然成立。
 
@@ -6576,13 +6576,13 @@ C 的冠峰位与 9.6 m 平滑最宽点未动，本轮不修。
 
 ### 二、四型并排对照
 
-[图 31](../../picture/devlog09-vol3-31.png)
+[图 31](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-31.png)
 
 同一正交比例尺（ortho 18.6 m，53.763 px/m）、同一机位、同一光照。青色虚线是 3.4 m 基准线，橙色短线是各型枝下高，橙色竖条标出「枝下高 → 冠底」的裸枝段。上排正视（−Y），下排侧视（+X）。
 
 ### 三、裸枝段局部
 
-[图 32](../../picture/devlog09-vol3-32.png)
+[图 32](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-32.png)
 
 同一像素比例裁切，覆盖 2.1–9.1 m。可以看清裸枝段不再是光杆：每根一级枝沿段长分布 3–5 根细枝，细枝末端有小突起（芽点）。
 
@@ -6806,7 +6806,7 @@ B / C / A′ 三型已导出（A 一并重导，保证同一版生成器几何�
 
 shots/oak_far.png
 
-[图 33](../../picture/devlog09-vol3-33.png)
+[图 33](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-33.png)
 
 机位：−52,690 / 40,000 / 地面 −638.667 + 170 =  −468.667 ；pitch −8°、yaw 180°。
 
@@ -6816,7 +6816,7 @@ shots/oak_far.png
 
 shots/oak_mid.png
 
-[图 34](../../picture/devlog09-vol3-34.png)
+[图 34](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-34.png)
 
 机位：−62,690 / 40,000 / 地面 −1,038.060 + 170 =  −868.060 ；pitch −12°、yaw 180°；同点水面 −959.959。
 
@@ -6826,7 +6826,7 @@ shots/oak_mid.png
 
 shots/oak_near.png
 
-[图 35](../../picture/devlog09-vol3-35.png)
+[图 35](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-35.png)
 
 机位：−67,690 / 40,000 / 地面 −993.855 + 170 =  −823.855 ；pitch −5°、yaw 180°；同点水面 −959.959。
 
@@ -6836,7 +6836,7 @@ shots/oak_near.png
 
 shots/oak_top.png
 
-[图 36](../../picture/devlog09-vol3-36.png)
+[图 36](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-36.png)
 
 机位： −56,762.6 / 36,155.7 / 19,040 （水面 −960 + 20,000）；pitch −75°。
 
@@ -6848,7 +6848,7 @@ shots/oak_top.png
 
 shots/oak_walk.png
 
-[图 37](../../picture/devlog09-vol3-37.png)
+[图 37](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-37.png)
 
 机位： −47,000 / 38,000 / 地面 −392.099 + 170 = −222.099 ；pitch −4°、yaw 180°、FOV 90°。
 
@@ -6900,7 +6900,7 @@ shots/oak_walk.png
 
 三项清理已全部在 UE 5.8.2 里改完并回读确认：母材质由 Masked 改为 Opaque；5 个 Static Mesh 的 Cast Shadow 关、碰撞置 NoCollision；材质已重编译，完成 213 个 Shader、100% 完成、无报错。本轮未存盘、未重烘、未摆香蒲、未导入竹。
 
-[图 38](../../picture/devlog09-vol3-38.png)
+[图 38](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-38.png)
 
 ### 一、母材质
 
@@ -7147,7 +7147,7 @@ CB 一律 = H × (1 − r型)，r型：A 0.480 / B 0.550 / C 0.480 / A′ 0.480�
 
 ### 五、布点平面简图
 
-[图 39](../../picture/devlog09-vol3-39.png)
+[图 39](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-39.png)
 
 图内：横轴 Y 沿岸、纵轴 X 进深，等距比例（1 m = 5.06 px）；20 个落点逐点标株号；蓝线为水线 X = −579.98；红色三角为禁植扇形（顶点 X −526.90 / Y 400.00，两腰水平 ±45°，底边落水线，扇形内 0 株）；左上角为 50 m 比例尺；顶部褐色斜线带为 8.1 m 不可植断崖。
 
@@ -7382,7 +7382,7 @@ Z 是逐株往下打线到地形，不是统一高度、也没有抬离水面；
 
 shots/typha_near.png
 
-[图 40](../../picture/devlog09-vol3-40.png)
+[图 40](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-40.png)
 
 距丛心  9.5 m （令允许 8–12 m；到最近植株边缘约 8.1 m，按丛心和按边缘量都在区间内），地面 +120，pitch −3°。
 
@@ -7392,7 +7392,7 @@ shots/typha_near.png
 
 shots/typha_water.png
 
-[图 41](../../picture/devlog09-vol3-41.png)
+[图 41](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-41.png)
 
 距丛  20.0 m ，地面 +170，pitch −6°。
 
@@ -7402,7 +7402,7 @@ shots/typha_water.png
 
 shots/typha_oak.png
 
-[图 42](../../picture/devlog09-vol3-42.png)
+[图 42](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-42.png)
 
 站在低组丛的水侧外缘：X −57,920 / Y 39,520（离丛心 3.6 m），地面 +170，pitch +2°、yaw −40°，朝岸上（+X）看。
 
@@ -7420,7 +7420,7 @@ P2 ：距相机 102 m，u = −0.522，被左前景香蒲遮住大半。
 
 shots/typha_edge_crop.png
 
-[图 43](../../picture/devlog09-vol3-43.png)
+[图 43](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-43.png)
 
 近景与同框帧里， 逆光的叶片边缘有白色 / 浅色细边 ，宽约 1–2 px，集中在朝向光源的叶尖与叶缘； 没有黑块 。
 
@@ -7543,11 +7543,11 @@ Y 向分布 ：南段 Y 152–326 共 10 株，北段 Y 570 共 1 株；中间 Y
 
 ### 七、两张图（交回第 7 项）
 
-[图 44](../../picture/devlog09-vol3-44.png)
+[图 44](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-44.png)
 
 图 1　坡脚线全景（A/B/C 三段拼接，4800×1052）。黄点为 11 株基座；红色虚线带为禁植扇形 Y 355–445；蓝色虚线带为柳带 Y 448–560。每段 Y 150.8 m，机位离坡脚线 100 m、高出水面 3.6 m，FOV 74°。
 
-[图 45](../../picture/devlog09-vol3-45.png)
+[图 45](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-45.png)
 
 图 2　从水边朝岸上看（1600×978）。机位高出水面 0.4 m、离岸 60 m，FOV 100°。画面内 T2–T9；T1 在左框外约 5 m，T10–T11 在右框外，见全景图。
 
@@ -7636,9 +7636,9 @@ A/B/C 三段各覆盖 Y 150.8 m，接缝在 Y≈293、441 的无树空档，已�
 日期 ：2026-12-06　 关卡 ：/Game/_MyProject/Maps/夏朝　 落位种子 ：611101 / 622202 / 633303 / 644404 / 655505（逐丛固定）
 结论 ：5 丛 × 19 竿已落位；判据 1–10 全部通过；扇形内 0 株、柳带内 0 株、离水最小净距 0.702 m；总三角面 284,050；未重烘。
 
-[图 46](../../picture/devlog09-vol3-46.png)
+[图 46](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-46.png)
 
-[图 47](../../picture/devlog09-vol3-47.png)
+[图 47](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-47.png)
 
 两帧均为 诊断帧，非最终光照 。临时 10 lux 平行光 + 天空光 1.0 + 曝光偏差 +4，取帧后已销毁；未重烘。
 
@@ -8203,7 +8203,7 @@ M07-LUO_三期_回位_图2_竹丛近景.png
 
 1. 图
 
-[图 48](../../picture/devlog09-vol3-48.png)
+[图 48](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-48.png)
 
 对象：/Game/Megaplant_Library/Tree_Goat_Willow/Tree_Goat_Willow_01/PVE_Goat_Willow_01
 
@@ -8702,7 +8702,7 @@ UE 导入 ：Interchange，recompute_normals=False、recompute_tangents=False、
 日期 ：2026-12-06　 关卡 ：/Game/_MyProject/Maps/夏朝（地形与水面在流送层 L_LuoRiver）　 落位种子 ：20261206
 结论 ：3 株占位柳已由 Tree_Goat_Willow_01_A 替换；旧占位 2 件 × 3 实例 hidden = True，未删除、未改材质/几何；actor 总数 3172 → 3175（+3）；禁植扇形内 0 株；未重烘。缩放三株均为  1.000000 ，未沿用旧占位的 973.1 / 771.2 / 863.7。
 
-[图 49](../../picture/devlog09-vol3-49.png)
+[图 49](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-49.png)
 
 ### 一、逐株落位（交回第 1 项）
 
@@ -8787,7 +8787,7 @@ UE 5.8 编辑器视口对 hidden 的显示存在已知不生效行为，按令�
 
 ### 七、一帧：三株柳 + 水面，正视图（交回第 7 项）
 
-[图 50](../../picture/devlog09-vol3-50.png)
+[图 50](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-50.png)
 
 相机（−680, 504, −8.3）m，yaw 0°，pitch 2.4°，FOV 62°，1600×900；水面 Z＝−9.600 m。W1/W2/W3 已用箭头标注。
 
@@ -9002,11 +9002,11 @@ Primitives with unbuilt interactions: 0
 
 shots/p3rebake_front_nolight.png（1600×900，1,173,227 B）
 
-[图 51](../../picture/devlog09-vol3-51.png)
+[图 51](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-51.png)
 
 标注版：shots/p3rebake_front_annotated.png
 
-[图 52](../../picture/devlog09-vol3-52.png)
+[图 52](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-52.png)
 
 机位与柳替换令完全一致： (−680, 504, −8.3) m，yaw 0°，pitch 2.4°，FOV 62°，RT 1600×900，曝光 bias +4 。
 
@@ -9026,7 +9026,7 @@ shots/p3rebake_front_nolight.png（1600×900，1,173,227 B）
 
 shots/p3rebake_front_reflit.png（1,624,447 B）
 
-[图 53](../../picture/devlog09-vol3-53.png)
+[图 53](../../picture/Execution%20and%20Verification%20(3)/09/devlog09-vol3-53.png)
 
 全画面均值  68.93 ，下半幅  135.01 ，与柳替换令旧帧（68.93 / 135.02）一致。
 
@@ -9118,3 +9118,4 @@ shots/p3rebake_front_reflit.png（1,624,447 B）
 这一烘是“第一次完整的光”。因为：今天之前，柳是占位（476 面），而今天之后，它是 70.8 万面的真身。而它是不是黑的，烘完才知道。
 
 烘完了。 光是落地的：前景河滩 37.04、对岸草带 60.51。柳是黑的：裸帧三株 6.12 / 2.36 / 2.57——但它是 Movable + Nanite Foliage，静态烘焙本来就不该照亮它；这一烘没有改变它的明暗（烘前烘后对照帧差值 ≤0.03）。  按令未改一物。
+【内容由AI大模型生成】

@@ -1261,19 +1261,19 @@ v2 oak_top_annotated_v2.png：MD5 84f0ac678327c329d4410e61e1fb3f4d（交付件�
 
 30 m（3,000 cm）
 
-[图 1](../../picture/devlog09-vol2-01.png)
+[图 1](../../picture/Measurement%20and%20Positioning%20(2)/09/devlog09-vol2-01.png)
 
 标注版（黄框为 OAK_STD_A_v2 冠区）：
 
-[图 2](../../picture/devlog09-vol2-02.png)
+[图 2](../../picture/Measurement%20and%20Positioning%20(2)/09/devlog09-vol2-02.png)
 
 100 m（10,000 cm）
 
-[图 3](../../picture/devlog09-vol2-03.png)
+[图 3](../../picture/Measurement%20and%20Positioning%20(2)/09/devlog09-vol2-03.png)
 
 标注版（中央黄框为标准株；左右两株体量明显更大的球状冠是既有低模树，不是标准株）：
 
-[图 4](../../picture/devlog09-vol2-04.png)
+[图 4](../../picture/Measurement%20and%20Positioning%20(2)/09/devlog09-vol2-04.png)
 
 ### 四、指标口径与实测
 
@@ -1312,7 +1312,7 @@ v2 oak_top_annotated_v2.png：MD5 84f0ac678327c329d4410e61e1fb3f4d（交付件�
 
 100 m 帧冠区包围盒 @@@origin:%5C%5B632%2C%20416%2C%20773%2C%20518%5C%5D#display:0#math:632%2C%20416%2C%20773%2C%20518@@@，叶掩膜占框内 16.9%。8× 放大后：
 
-[图 5](../../picture/devlog09-vol2-05.png)
+[图 5](../../picture/Measurement%20and%20Positioning%20(2)/09/devlog09-vol2-05.png)
 
 外缘是逐张叶卡拼出的锯齿，能看到叶片之间的空隙与外伸的单叶，没有出现低模树那种平滑的球状外廓。判据 3 成立。
 
@@ -1422,25 +1422,25 @@ v2 oak_top_annotated_v2.png：MD5 84f0ac678327c329d4410e61e1fb3f4d（交付件�
 
 同一正交比例尺、同一光照、同一套材质 （Cycles 24 spp，正交口径 18.6 m，图内每格 1:1；横向细线每 2 m，青色虚线为枝下高 3.4 m，左下角为 5 m 标尺）。
 
-[图 6](../../picture/devlog09-vol2-06.png)
+[图 6](../../picture/Measurement%20and%20Positioning%20(2)/09/devlog09-vol2-06.png)
 
 单型正视图（裁到单格，便于看轮廓）：
 
 A 宽伞形
 
-[图 7](../../picture/devlog09-vol2-07.png)
+[图 7](../../picture/Measurement%20and%20Positioning%20(2)/09/devlog09-vol2-07.png)
 
 B 卵形偏窄
 
-[图 8](../../picture/devlog09-vol2-08.png)
+[图 8](../../picture/Measurement%20and%20Positioning%20(2)/09/devlog09-vol2-08.png)
 
 C 偏冠
 
-[图 9](../../picture/devlog09-vol2-09.png)
+[图 9](../../picture/Measurement%20and%20Positioning%20(2)/09/devlog09-vol2-09.png)
 
 A′ 变体
 
-[图 10](../../picture/devlog09-vol2-10.png)
+[图 10](../../picture/Measurement%20and%20Positioning%20(2)/09/devlog09-vol2-10.png)
 
 ### 三、实测参数表
 
@@ -1780,27 +1780,27 @@ B：4.0 / 15.18 =  0.2635
 
 柏（法线）
 
-[图 11](../../picture/devlog09-vol2-11.png)
+[图 11](../../picture/Measurement%20and%20Positioning%20(2)/09/devlog09-vol2-11.png)
 
 松（法线）
 
-[图 12](../../picture/devlog09-vol2-12.png)
+[图 12](../../picture/Measurement%20and%20Positioning%20(2)/09/devlog09-vol2-12.png)
 
 柳（法线）
 
-[图 13](../../picture/devlog09-vol2-13.png)
+[图 13](../../picture/Measurement%20and%20Positioning%20(2)/09/devlog09-vol2-13.png)
 
 竹（法线）
 
-[图 14](../../picture/devlog09-vol2-14.png)
+[图 14](../../picture/Measurement%20and%20Positioning%20(2)/09/devlog09-vol2-14.png)
 
 全景（法线）
 
-[图 15](../../picture/devlog09-vol2-15.png)
+[图 15](../../picture/Measurement%20and%20Positioning%20(2)/09/devlog09-vol2-15.png)
 
 全景（基础色）
 
-[图 16](../../picture/devlog09-vol2-16.png)
+[图 16](../../picture/Measurement%20and%20Positioning%20(2)/09/devlog09-vol2-16.png)
 
 ### 六、本轮回执：做了什么、没做什么
 
@@ -2087,3 +2087,5 @@ m. | ΔY (m) | 偏移距离 (m) |
 | N2 | LUO_P3B_N2_C1 | −569.0439 | 598.1371 | B2 | −4.0439 | +105.1371 |  105.215  |
 | N2 | LUO_P3B_N2_C2 | −568.5152 | 598.6008 | B2 | −3.5152 | +105.6008 |  105.659  |
 | N2 | LUO_P3B_N2_C3 | −567.9488 | 598.0058 | B2 | −2.9488 | +105.0058 |  105.047  |
+
+【内容由AI大模型生成】
