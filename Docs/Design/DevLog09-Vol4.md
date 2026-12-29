@@ -1410,11 +1410,11 @@ Y 13,630.0 ～ 60,350.0 uu （东西向；Y 小 = 西，Y 大 = 东）。
 
 读法 B 实拍（距岸 300 m，陆侧，1.7 m 眼高） ：谷地 1.02%，看不到水。
 
-[图 1](../../picture/devlog09-vol4-01.png)
+[图 1](../../picture/Upstream%20and%20Contemporary%20(4)/09/devlog09-vol4-01.png)
 
 读法 A 实拍（距岸 300 m，水侧） ：谷地 48.08%，人已下到河床。
 
-[图 2](../../picture/devlog09-vol4-02.png)
+[图 2](../../picture/Upstream%20and%20Contemporary%20(4)/09/devlog09-vol4-02.png)
 
 4. 定版建议
 
@@ -1426,7 +1426,7 @@ Y 13,630.0 ～ 60,350.0 uu （东西向；Y 小 = 西，Y 大 = 东）。
 
 画面前景是台地草皮，中景金褐河谷带横贯，水面的白色反光点在带上可辨 —— 符合「远零是发现」。
 
-[图 3](../../picture/devlog09-vol4-03.png)
+[图 3](../../picture/Upstream%20and%20Contemporary%20(4)/09/devlog09-vol4-03.png)
 
 备选 ：若坚持「远零必须比远A 更远」，取  −57,690 / 40,000 / 地面 −936.00 + 170 = −766.00，pitch −6° ，距岸 150 m、谷地 25.88%、非天空 56.74%。代价是前景变成河床，读感从「发现」偏向「到达」，与远A 的角色重叠。
 
@@ -1591,3 +1591,4 @@ _ue_p3_seam_probe.py / _ue_p3_seam_probe.json（X −46,500…−41,000，step 2
 _ue_p3_seam_fine.py / _ue_p3_seam_fine.json（X −44,500…−42,400，step 100，三条 Y）
 
 没有改地形、没有改布点、没有建任何资产、没有落盘。
+【内容由AI大模型生成】
