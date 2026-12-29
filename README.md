@@ -70,13 +70,13 @@
   * *13 篇基线与方案，火盆、天光井、展板与古洛河开工一次定案，3 号基址整体冻结。*
 - 📘 [DevLog07 合订本 二｜量尺与定位](Docs/Design/08_DevLog07_Vol2.md)
   * *造尺量化六材偏移，溯源到贴图与法线；标定判读上限，改问法不改几何。*
-- 📘 [DevLog08 合订本 二｜量尺与定位](Docs/Design/12_DevLog08_Vol2.md)
+- 📘 [DevLog08 合订本 二｜量尺与定位](Docs/Design/DevLog08-Vol2.md)
   * *15 篇只读核查，共面与退役引用、859 三查、材质辨识逐条对账。*
 - 📘 [DevLog09 合订本 二｜量尺与定位](Docs/Design/16_DevLog09_Vol2.md)
   * *12 篇定向核对，曝光复测与闪烁归因、布点与禁植求交逐条定尺。*
 - 📘 [DevLog07 合订本 三｜执行与验证](Docs/Design/09_DevLog07_Vol3.md)
   * *逐槽指派配前后帧回读，134 表锁定改动量与帧时间，材质层就此冻结。*
-- 📘 [DevLog08 合订本 三｜执行与验证](Docs/Design/13_DevLog08_Vol3.md)
+- 📘 [DevLog08 合订本 三｜执行与验证](Docs/Design/DevLog08-Vol3.md)
   * *43 篇施工与实走记录，422 表锁定前后帧差异，逐槽回读闭环。*
 - 📘 [DevLog09 合订本 三｜执行与验证](Docs/Design/18_DevLog09_Vol3.md)
   * *55 篇施工与验证，485 表、53 图逐件对账，回退与作废全部留痕。*
